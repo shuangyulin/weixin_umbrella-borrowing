@@ -1,0 +1,119 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/login/login",
+    "pages/register/register",
+    "pages/forget/forget",
+    "pages/center/center",
+    "pages/user-info/user-info",
+    "pages/chat/chat",
+    "pages/news-detail/news-detail",
+    "pages/yonghu/list",
+    "pages/yonghu/add-or-update",
+    "pages/yonghu/detail",
+    "pages/sanzhuangxinxi/list",
+    "pages/sanzhuangxinxi/add-or-update",
+    "pages/sanzhuangxinxi/detail",
+    "pages/yusanzujie/list",
+    "pages/yusanzujie/add-or-update",
+    "pages/yusanzujie/detail",
+    "pages/yuqitixing/list",
+    "pages/yuqitixing/add-or-update",
+    "pages/yuqitixing/detail",
+    "pages/baosunfankui/list",
+    "pages/baosunfankui/add-or-update",
+    "pages/baosunfankui/detail",
+    "pages/yusanguihai/list",
+    "pages/yusanguihai/add-or-update",
+    "pages/yusanguihai/detail",
+    "pages/yuqifakuan/list",
+    "pages/yuqifakuan/add-or-update",
+    "pages/yuqifakuan/detail",
+    "pages/chathelper/list",
+    "pages/chathelper/add-or-update",
+    "pages/chathelper/detail",
+    "pages/syslog/list",
+    "pages/syslog/add-or-update",
+    "pages/syslog/detail",
+    "pages/newstype/list",
+    "pages/newstype/add-or-update",
+    "pages/newstype/detail",
+    "pages/news/list",
+    "pages/news/add-or-update",
+    "pages/storeup/list",
+    "pages/storeup/add-or-update",
+    "pages/storeup/detail",
+    "pages/messages/list",
+    "pages/messages/liuyan",
+    "pages/sensitivewords/list",
+    "pages/sensitivewords/add-or-update",
+    "pages/sensitivewords/detail",
+    "pages/discusssanzhuangxinxi/list",
+    "pages/discusssanzhuangxinxi/add-or-update",
+    "pages/discusssanzhuangxinxi/detail",
+    "pages/pay-confirm/pay-confirm",
+    "common/linkOthers/linkOthers"
+  ],
+  "subPackages": [],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "基于小程序的智能雨伞借取系统",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#FFFFFF",
+    "selectedColor": "#FEFFB8",
+    "borderStyle": "white",
+    "backgroundColor": "#859C41",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/tabs/index.png",
+        "selectedIconPath": "static/tabs/index1.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/sanzhuangxinxi/list",
+        "iconPath": "/static/tabs/icon1.png",
+        "selectedIconPath": "/static/tabs/icon1_act.png",
+        "text": "伞桩信息"
+      },
+      {
+        "pagePath": "pages/chat/chat",
+        "iconPath": "static/tabs/service.png",
+        "selectedIconPath": "static/tabs/service_act.png",
+        "text": "在线客服"
+      },
+      {
+        "pagePath": "pages/messages/list",
+        "iconPath": "static/tabs/message.png",
+        "selectedIconPath": "static/tabs/message_act.png",
+        "text": "留言反馈"
+      },
+      {
+        "pagePath": "pages/center/center",
+        "iconPath": "static/tabs/mine.png",
+        "selectedIconPath": "static/tabs/mine1.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "获取地址"
+    }
+  },
+  "requiredPrivateInfos": [
+    "chooseLocation",
+    "getLocation"
+  ],
+  "usingComponents": {
+    "uni-load-more": "/components/mescroll-uni/mescroll-uni",
+    "mescroll-uni": "/components/mescroll-uni/mescroll-uni",
+    "uni-popup": "/components/uni-popup/uni-popup",
+    "z-swiper-item": "/components/zebra-swiper/components/z-swiper-item/z-swiper-item",
+    "z-swiper": "/components/zebra-swiper/components/z-swiper/z-swiper",
+    "music-play": "/components/musicPlay/musicPlay"
+  }
+}

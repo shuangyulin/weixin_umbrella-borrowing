@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.YusanguihaiDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.YusanguihaiEntity" id="yusanguihaiMap">
+        <result property="guihaibianhao" column="guihaibianhao"/>
+        <result property="zujiebianhao" column="zujiebianhao"/>
+        <result property="sanzhuangbianhao" column="sanzhuangbianhao"/>
+        <result property="tupian" column="tupian"/>
+        <result property="yusanleibie" column="yusanleibie"/>
+        <result property="zujin" column="zujin"/>
+        <result property="yajin" column="yajin"/>
+        <result property="yinghairiqi" column="yinghairiqi"/>
+        <result property="yonghuzhanghao" column="yonghuzhanghao"/>
+        <result property="yonghuxingming" column="yonghuxingming"/>
+        <result property="lianxifangshi" column="lianxifangshi"/>
+        <result property="guihaishijian" column="guihaishijian"/>
+        <result property="ispay" column="ispay"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.YusanguihaiVO" >
+		SELECT * FROM yusanguihai  yusanguihai         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.YusanguihaiVO" >
+		SELECT  yusanguihai.* FROM yusanguihai  yusanguihai 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.YusanguihaiView" >
+
+		SELECT  yusanguihai.* FROM yusanguihai  yusanguihai 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.YusanguihaiView" >
+		SELECT * FROM yusanguihai  yusanguihai <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>
